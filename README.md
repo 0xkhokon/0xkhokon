@@ -1,16 +1,31 @@
-## Hi there 👋
+# Khokon
 
-<!--
-**0xkhokon/0xkhokon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I don't show my face.
+I build what cannot be controlled.
 
-Here are some ideas to get you started:
+No face. No name. Only code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [Open Source Non-custodial Wallet](https://github.com/0xkhokon/os-non-custodial-wallet)
+
+Building open-source decentralized tools.
+
+- Multichain: BTC, EVM, and Solana
+- 24-word seed
+- Fresh receive address every time
+- 17 languages
+- Zero fee
+- Mobile, desktop, and extension
+
+## Tech stack
+
+JavaScript · Vite · ethers · Bitcoin · Solana
+
+## Principles
+
+- Non-custodial: your keys, your coins
+- Privacy first
+- Open source
+- The owner cannot control users' funds
+- Voluntary donations only
